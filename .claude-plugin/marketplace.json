@@ -1,0 +1,20 @@
+{
+  "name": "snaptrade",
+  "description": "Official SnapTrade plugin marketplace — connect your brokerage accounts to Claude with read-only portfolio, income, and account tools.",
+  "owner": {
+    "name": "SnapTrade",
+    "email": "support@snaptrade.com",
+    "url": "https://snaptrade.com"
+  },
+  "plugins": [
+    {
+      "name": "snaptrade",
+      "source": "./",
+      "description": "Connect your brokerage accounts to Claude via SnapTrade. Read-only access to positions, balances, orders, and activity, with skills for portfolio reviews, income reports, and connecting new brokerages.",
+      "version": "1.0.0",
+      "author": {
+        "name": "SnapTrade"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "snaptrade",
+  "description": "Connect your brokerage accounts to Claude via SnapTrade. Read-only access to positions, balances, orders, and activity across your linked accounts, with skills for portfolio reviews, income reports, and connecting new brokerages.",
+  "version": "1.0.0",
+  "author": {
+    "name": "SnapTrade",
+    "email": "support@snaptrade.com",
+    "url": "https://snaptrade.com"
+  },
+  "homepage": "https://docs.snaptrade.com",
+  "repository": "https://github.com/passiv/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "snaptrade",
+    "brokerage",
+    "portfolio",
+    "investing",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": {
+    "snaptrade": {
+      "type": "http",
+      "url": "https://mcp.snaptrade.com/mcp"
+    }
+  }
+}
