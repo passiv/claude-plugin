@@ -1,7 +1,8 @@
 {
   "name": "snaptrade",
+  "displayName": "SnapTrade",
   "description": "Connect your brokerage accounts to Claude via SnapTrade. Read-only access to positions, balances, orders, and activity across your linked accounts, with skills for portfolio reviews, income reports, and connecting new brokerages.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "SnapTrade",
     "email": "support@snaptrade.com",

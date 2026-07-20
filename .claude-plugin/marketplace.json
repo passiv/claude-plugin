@@ -9,9 +9,10 @@
   "plugins": [
     {
       "name": "snaptrade",
+      "displayName": "SnapTrade",
       "source": "./",
       "description": "Connect your brokerage accounts to Claude via SnapTrade. Read-only access to positions, balances, orders, and activity, with skills for portfolio reviews, income reports, and connecting new brokerages.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "SnapTrade"
       }
