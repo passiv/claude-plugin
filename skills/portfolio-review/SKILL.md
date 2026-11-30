@@ -21,16 +21,20 @@ never trade or move money.
    stale. If a connection looks broken, tell the user reconnecting may be needed
    (the `connect-brokerage` skill handles that).
 3. **Drill down only where it helps.** For questions about a specific account,
-   use `AccountInformation_listUserAccounts` to find the account id, then:
+   use `AccountInformation_listAllUserAccounts` to read the `accounts` array and
+   select an account with `kind=investment`, then:
    - `AccountInformation_getAllAccountPositions` for holdings,
    - `AccountInformation_getUserAccountBalance` for cash and buying power,
-   - `AccountInformation_getUserAccountRecentOrdersV2` for the latest orders,
+   - `AccountInformation_getAllAccountOrders` for order history in its `orders`
+     array; read each leg's `instrument` within `legs`,
    - `AccountInformation_getAccountBalanceHistory` for how the balance has
      trended over time.
 4. **Convert currencies explicitly.** Multi-currency portfolios are common
    (especially CAD/USD). `get_portfolio_summary` already reports in a single
-   currency; if you compute anything yourself across currencies, fetch the rate
-   with `ReferenceData_getCurrencyExchangeRatePair` and say which rate you used.
+   currency; request the desired reporting currency through that summary tool.
+   The Portfolio server does not expose a standalone exchange-rate tool. If
+   you cannot obtain a conversion, keep currencies separate and explain the
+   limitation instead of inventing a rate.
 
 ## Presenting the review
 
