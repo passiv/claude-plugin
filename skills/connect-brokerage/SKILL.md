@@ -29,8 +29,9 @@ hosted portal — you only hand them the link.
    - access is **read-only**: no trading, no money movement.
 4. **Verify after they're done.** When the user says they've finished, call
    `Connections_listBrokerageAuthorizations` again to confirm the connection
-   appears and is enabled, then `AccountInformation_listUserAccounts` to show
-   them the accounts that came through. A brand-new connection may take a
+   appears and is enabled, then `AccountInformation_listAllUserAccounts` to show
+   them the accounts in its `accounts` array. Account `kind` distinguishes
+   investment accounts from other account types. A brand-new connection may take a
    moment to finish its first sync — if holdings look empty, say the initial
    sync may still be running rather than declaring the connection broken.
 
