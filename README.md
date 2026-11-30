@@ -11,11 +11,11 @@ common workflows.
 OAuth-secured MCP endpoint. Read-only tools for:
 
 - Connections: which brokerages you've linked and their accounts
-- Account information: balances, positions, orders, activities, balance history
+- Account information: balances, positions, orders, transactions, balance history
 - Portfolio & income summaries: cross-account aggregates — total value,
   allocation, concentration, unrealized P&L, and dividend/interest income for
   any period
-- Reference data: currencies, exchange rates, exchanges, security types
+- Reference data: supported exchanges and partner configuration
 
 No write or trading operations are exposed. Access is granted through
 SnapTrade's OAuth consent flow the first time Claude connects, and you can
