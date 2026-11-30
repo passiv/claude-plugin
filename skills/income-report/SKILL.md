@@ -19,13 +19,18 @@ dividends, interest, fees, and contributions — over a period they care about.
    contributions/deposits.
 3. **Drill into specifics on request.** For questions like "which stock paid
    me the most?" or "show me the actual dividend payments", use
-   `AccountInformation_getAccountActivities` per account (get account ids from
-   `AccountInformation_listUserAccounts`) and filter for dividend/interest
-   activity types. Attribute payments to symbols from the activity records —
+   `AccountInformation_getAccountTransactions` per account (get account ids from
+   `AccountInformation_listAllUserAccounts` in its `accounts` array; select
+   `kind=investment`). Read the `data` array and follow `pagination` to cover
+   the requested period, then filter for dividend/interest transaction types.
+   Use `date`, `priced_in`, and `instrument` from each transaction for its
+   date, currency, and security. Attribute payments to those instruments —
    don't infer them from current holdings, which may have changed.
 4. **Currency:** the summary already normalizes to one currency — state which
-   one. If the user wants figures in a different currency, convert with
-   `ReferenceData_getCurrencyExchangeRatePair` and cite the rate.
+   one. Request a different reporting currency through `get_income_summary`
+   when needed. The Portfolio server does not expose a standalone exchange-rate
+   tool; keep raw transaction amounts in their reported currencies if a
+   conversion is unavailable.
 
 ## Presenting the report
 
